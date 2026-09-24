@@ -1,0 +1,8 @@
+# Dry run: all three elicitation methods on 60 items.
+#   python -m trustgate sweep --config configs/sweeps/llm_smoke.yaml
+name: llm_smoke
+base: configs/llm/smoke_qwen3.yaml
+variants:
+  scores: {}
+  verbalized: {model: {elicitation: verbalized}}
+  self_consistency: {model: {elicitation: self_consistency}}

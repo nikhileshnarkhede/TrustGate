@@ -1,0 +1,13 @@
+# Variant: independent rewording of every description; meta no longer reads as "any command".
+instructions: "Which domain does this request to a virtual assistant belong to?"
+options:
+  banking: "checking and savings accounts: balance, moving money, paying bills, recent transactions, PIN, routing number, fraud"
+  credit_cards: "credit cards: credit limit, interest rate, reward points, new or replacement card, declined card, credit score"
+  kitchen_and_dining: "cooking and eating out: recipes, ingredients, nutrition, cooking time, restaurant bookings and reviews"
+  home: "everyday assistant tasks: play music, reminders, calendar events, to-do and shopping lists, online orders, smart home"
+  auto_and_commute: "driving and commuting: directions, traffic, rides, fuel, tire pressure, oil changes, car maintenance"
+  travel: "trips: flights, hotels, flight status, visas, vaccines, luggage, currency exchange, plug types, translation"
+  utility: "quick facts and tools: weather, time or date, alarms, timers, calculations, definitions, spelling, calls and texts"
+  work: "employment and benefits: vacation days, paychecks, direct deposit, taxes and W-2, 401k, insurance, meetings"
+  small_talk: "casual conversation: hello, thanks, goodbye, jokes, fun facts, asking the assistant about itself"
+  meta: "the assistant's own settings: its name, voice, accent, speed, volume, language, reset, plus bare replies yes, no, cancel, repeat"

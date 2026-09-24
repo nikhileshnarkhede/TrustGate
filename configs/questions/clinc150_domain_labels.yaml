@@ -1,0 +1,13 @@
+# Variant: domain names only, no descriptions.
+instructions: "Which domain does this request to a virtual assistant belong to?"
+options:
+  banking: ""
+  credit_cards: ""
+  kitchen_and_dining: ""
+  home: ""
+  auto_and_commute: ""
+  travel: ""
+  utility: ""
+  work: ""
+  small_talk: ""
+  meta: ""

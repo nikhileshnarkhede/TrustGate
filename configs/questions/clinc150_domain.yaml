@@ -1,0 +1,15 @@
+# Laya `choice` question for CLINC150 domain classification (10 options).
+# Keys are the CLINC150 domain names. Descriptions are written at domain level.
+# Changing this file changes the prompt: record it in the paper appendix.
+instructions: "Which domain does this request to a virtual assistant belong to?"
+options:
+  banking: "bank accounts: balances, transfers, transactions, bills and payments, PINs, routing numbers, blocked or frozen accounts, fraud"
+  credit_cards: "credit cards: limits, APR, rewards, card applications, lost, damaged or declined cards, credit score, foreign fees"
+  kitchen_and_dining: "food and restaurants: recipes, ingredients, calories and nutrition, cooking time, restaurant reviews and reservations"
+  home: "personal organizer and home: music, playlists, reminders, calendar, to-do and shopping lists, online orders, smart home devices"
+  auto_and_commute: "cars and getting around: directions, traffic, distance, rideshare, gas, mileage, tires, oil changes, car maintenance"
+  travel: "travel: flights, hotels, car rental, visas, vaccines, luggage, exchange rates, time zones, translation, travel alerts"
+  utility: "everyday tools: weather, time, date, alarms, timers, calls and texts, calculator, definitions, spelling, unit conversion, dice and coins"
+  work: "job and workplace: paid time off, payday, income, taxes, W-2, 401k, insurance, direct deposit, meetings, holidays"
+  small_talk: "chit-chat with the assistant: greetings, thanks, goodbyes, jokes, fun facts, questions about the assistant itself"
+  meta: "controlling the assistant: confirming or declining, cancel, repeat, change its name, voice, volume, speed, accent or language, reset settings, sync devices"

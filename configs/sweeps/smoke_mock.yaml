@@ -1,0 +1,10 @@
+# Offline check of the sweep machinery (mock model).
+name: smoke_mock
+base: configs/smoke_mock.yaml
+common:
+  predict_splits: [calib, test, ood_test]
+variants:
+  base: {}
+  labels_only:
+    dataset: {question_file: configs/questions/clinc150_domain_labels.yaml}
+  shuffle_1: {question_order_seed: 1}

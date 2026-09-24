@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use TrustGate, please cite it as below."
+title: "TrustGate: calibration audit and confidence-gated triage for System One decision models"
+authors:
+  - family-names: Narkhede
+    given-names: Nikhilesh
+version: 0.1.0
+date-released: 2026-09-24
+license: MIT
+repository-code: "https://github.com/nikhileshnarkhede/TrustGate"
+keywords:
+  - calibration
+  - selective prediction
+  - LLM cascades
+  - decision models
+  - uncertainty

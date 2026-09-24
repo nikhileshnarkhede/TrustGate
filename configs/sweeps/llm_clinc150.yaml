@@ -1,0 +1,13 @@
+# RQ2 on CLINC150: exact scores and verbalized confidence, plus two option orders for LLM position bias.
+# Self-consistency is derived from the scores afterwards (python -m trustgate derive-sc).
+#   python -m trustgate sweep --config configs/sweeps/llm_clinc150.yaml
+#   python -m trustgate positions --config configs/sweeps/llm_clinc150.yaml   (uses scores + shuffles)
+name: llm_clinc150
+base: configs/llm/clinc150_qwen3.yaml
+common:
+  model: {latency_probe_n: 0}
+variants:
+  scores: {}
+  verbalized: {model: {elicitation: verbalized}}
+  shuffle_1: {question_order_seed: 1}
+  shuffle_2: {question_order_seed: 2}

@@ -1,0 +1,29 @@
+# Phase 1 / RQ1 + RQ4: is Laya calibrated on CLINC150 domains, and does confidence warn on out-of-scope queries?
+experiment: clinc150_domain__laya_en
+group: 01_clinc150_laya
+seed: 13
+
+dataset:
+  name: clinc150
+  task: domain
+  question_file: configs/questions/clinc150_domain.yaml
+  train_probe_n: 3000        # membership probe (contamination); 0 disables
+
+model:
+  backend: laya
+  repo: convaiinnovations/laya
+  subfolder: null            # "multilingual" for laya-multilingual
+  device: cuda               # falls back to CPU automatically
+  precision: fp32            # fp32 = batch-independent numbers (research); auto = Laya default bf16/fp16 (speed)
+  head_max_len: null         # Laya default 192 tokens for instruction + options; options past it are truncated
+  max_len: null              # Laya default 512
+  batch_size: 64
+  latency_probe_n: 50
+
+audit:
+  ece_bins: 15
+  bootstrap: 1000
+  coverages: [0.5, 0.8, 0.9]
+  target_accuracy: [0.90, 0.95]
+  risk_delta: 0.05           # risk-controlled thresholds: accuracy >= target with prob >= 95%
+  threshold_grid: 50         # candidate thresholds (Bonferroni over the grid)

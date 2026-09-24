@@ -1,0 +1,23 @@
+# Prompt and option-order sensitivity for Laya on CLINC150 domains.
+# Question: do accuracy and (mis)calibration depend on how the options are written or ordered?
+#   python -m trustgate sweep --config configs/sweeps/clinc150_prompt.yaml
+name: clinc150_prompt
+base: configs/clinc150_laya_en.yaml
+common:                    # applied to every variant except the base run
+  predict_splits: [calib, test, ood_test]
+  model: {latency_probe_n: 0}
+variants:
+  descriptive: {}          # the base experiment, reused if its predictions exist
+  labels_only:
+    dataset: {question_file: configs/questions/clinc150_domain_labels.yaml}
+  alt_wording:
+    dataset: {question_file: configs/questions/clinc150_domain_alt.yaml}
+  intent_names:
+    dataset: {question_file: configs/questions/clinc150_domain_intents.yaml}
+  descriptive_long_head:   # option budget 192 -> 512 tokens, so descriptions are not truncated
+    model: {head_max_len: 512, max_len: 1024}
+  intent_names_long_head:
+    dataset: {question_file: configs/questions/clinc150_domain_intents.yaml}
+    model: {head_max_len: 512, max_len: 1024}
+  shuffle_1: {question_order_seed: 1}
+  shuffle_2: {question_order_seed: 2}

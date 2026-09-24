@@ -1,0 +1,14 @@
+# Accuracy and calibration vs number of options (Laya's documented weak spot above ~20).
+#   python -m trustgate sweep --config configs/sweeps/banking77_cardinality.yaml
+name: banking77_cardinality
+base: configs/banking77_laya_en.yaml
+common:
+  model: {latency_probe_n: 0}
+variants:
+  k77: {}
+  k5_s0:  {dataset: {task: k5_s0,  n_labels: 5,  label_seed: 0}}
+  k10_s0: {dataset: {task: k10_s0, n_labels: 10, label_seed: 0}}
+  k10_s1: {dataset: {task: k10_s1, n_labels: 10, label_seed: 1}}
+  k10_s2: {dataset: {task: k10_s2, n_labels: 10, label_seed: 2}}
+  k20_s0: {dataset: {task: k20_s0, n_labels: 20, label_seed: 0}}
+  k40_s0: {dataset: {task: k40_s0, n_labels: 40, label_seed: 0}}

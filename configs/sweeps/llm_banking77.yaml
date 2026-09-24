@@ -1,0 +1,12 @@
+# RQ2 on Banking77: K = 10 and K = 77, exact scores and verbalized confidence.
+# Self-consistency is derived from the scores afterwards (python -m trustgate derive-sc).
+#   python -m trustgate sweep --config configs/sweeps/llm_banking77.yaml
+name: llm_banking77
+base: configs/llm/banking77_qwen3.yaml
+common:
+  model: {latency_probe_n: 0}
+variants:
+  k10_scores: {}
+  k10_verbalized: {model: {elicitation: verbalized}}
+  k77_scores: {dataset: {task: k77_s0, n_labels: 77}}
+  k77_verbalized: {dataset: {task: k77_s0, n_labels: 77}, model: {elicitation: verbalized, gen_batch_size: 4}}

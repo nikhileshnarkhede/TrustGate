@@ -1,0 +1,25 @@
+# Offline smoke test: synthetic data + mock model. No GPU, no download.
+# Run this first to check the install:  python -m trustgate run --config configs/smoke_mock.yaml
+experiment: smoke_mock
+group: 00_setup
+seed: 13
+
+dataset:
+  name: synthetic
+  task: domain
+  question_file: configs/questions/clinc150_domain.yaml
+  train_probe_n: 500
+  sizes: {calib: 600, test: 900, ood_test: 300, train: 1500}
+
+model:
+  backend: mock
+  mock_accuracy: 0.85
+  mock_overconfidence: 2.5
+  batch_size: 64
+  latency_probe_n: 10
+
+audit:
+  ece_bins: 15
+  bootstrap: 200
+  coverages: [0.5, 0.8, 0.9]
+  target_accuracy: [0.90, 0.95]

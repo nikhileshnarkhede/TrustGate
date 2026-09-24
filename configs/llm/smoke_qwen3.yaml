@@ -1,0 +1,28 @@
+# Dry run of the LLM tier: 60 CLINC items per method. First run downloads Qwen3-8B (~16 GB).
+experiment: llm_smoke__qwen3_8b
+group: 00_setup
+seed: 13
+dataset:
+  name: clinc150
+  task: domain
+  question_file: configs/questions/clinc150_domain.yaml
+  max_items: {calib: 20, test: 30, ood_test: 10}
+predict_splits: [calib, test, ood_test]
+model:
+  backend: hf_llm
+  repo: Qwen/Qwen3-8B         # open weights (Apache 2.0); about 16 GB download, loaded in 4-bit (~6 GB VRAM)
+  quantization: 4bit
+  device: cuda
+  elicitation: scores         # scores | verbalized | self_consistency
+  sc_samples: 3
+  sc_temperature: 1.0
+  gen_batch_size: 16
+  max_new_tokens: 16
+  latency_probe_n: 5
+audit:
+  ece_bins: 15
+  bootstrap: 100
+  coverages: [0.5, 0.8, 0.9]
+  target_accuracy: [0.90, 0.95]
+  risk_delta: 0.05
+  threshold_grid: 50

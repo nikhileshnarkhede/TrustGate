@@ -1,0 +1,21 @@
+# Per-language calibration of laya-multilingual on MASSIVE scenarios (same English options everywhere).
+#   python -m trustgate sweep --config configs/sweeps/massive_languages.yaml
+name: massive_languages
+base: configs/massive_laya_multi.yaml
+common:
+  predict_splits: [calib, test]
+  model: {latency_probe_n: 0}
+variants:
+  en-US: {}
+  en-US_laya_en:           # English checkpoint on the same data, for reference
+    model: {subfolder: null}
+  de-DE: {dataset: {task: scenario_de-DE, locale: de-DE}}
+  es-ES: {dataset: {task: scenario_es-ES, locale: es-ES}}
+  fr-FR: {dataset: {task: scenario_fr-FR, locale: fr-FR}}
+  hi-IN: {dataset: {task: scenario_hi-IN, locale: hi-IN}}
+  ja-JP: {dataset: {task: scenario_ja-JP, locale: ja-JP}}
+  zh-CN: {dataset: {task: scenario_zh-CN, locale: zh-CN}}
+  ar-SA: {dataset: {task: scenario_ar-SA, locale: ar-SA}}
+  sw-KE: {dataset: {task: scenario_sw-KE, locale: sw-KE}}
+  am-ET: {dataset: {task: scenario_am-ET, locale: am-ET}}
+  km-KH: {dataset: {task: scenario_km-KH, locale: km-KH}}

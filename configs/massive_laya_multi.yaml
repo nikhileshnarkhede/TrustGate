@@ -1,0 +1,31 @@
+# Phase 2 / multilingual: laya-multilingual on MASSIVE scenarios (18 classes), en-US.
+# Other locales run through configs/sweeps/massive_languages.yaml.
+experiment: massive_scenario__laya_multi
+group: 03_massive_laya
+seed: 13
+
+dataset:
+  name: massive
+  task: scenario_en-US       # names the splits folder; must change with locale
+  locale: en-US
+  question_file: configs/questions/massive_scenario.yaml
+  train_probe_n: 1000
+
+model:
+  backend: laya
+  repo: convaiinnovations/laya
+  subfolder: multilingual
+  device: cuda
+  precision: fp32
+  head_max_len: null
+  max_len: null
+  batch_size: 64
+  latency_probe_n: 50
+
+audit:
+  ece_bins: 15
+  bootstrap: 1000
+  coverages: [0.5, 0.8, 0.9]
+  target_accuracy: [0.90, 0.95]
+  risk_delta: 0.05
+  threshold_grid: 50

@@ -1,0 +1,13 @@
+# RQ2 on MASSIVE: exact scores in four languages, verbalized on the extremes (en-US, km-KH).
+#   python -m trustgate sweep --config configs/sweeps/llm_massive.yaml
+name: llm_massive
+base: configs/llm/massive_qwen3.yaml
+common:
+  model: {latency_probe_n: 0}
+variants:
+  en-US: {}
+  de-DE: {dataset: {task: scenario_de-DE, locale: de-DE}}
+  hi-IN: {dataset: {task: scenario_hi-IN, locale: hi-IN}}
+  km-KH: {dataset: {task: scenario_km-KH, locale: km-KH}}
+  en-US_verbalized: {model: {elicitation: verbalized}}
+  km-KH_verbalized: {dataset: {task: scenario_km-KH, locale: km-KH}, model: {elicitation: verbalized}}

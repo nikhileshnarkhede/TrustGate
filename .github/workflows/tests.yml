@@ -1,0 +1,14 @@
+# CPU-only test run on every push: metric unit tests, mock end-to-end pipeline, sweeps, compare, cascade,
+# figures. No GPU, no model download (Laya and Qwen tiers are exercised on the real machine).
+name: tests
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[dev]"
+      - run: pytest -q

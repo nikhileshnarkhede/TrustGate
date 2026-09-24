@@ -1,0 +1,33 @@
+# Phase 2 / cardinality: Laya (English) on all 77 Banking77 intents.
+# Smaller label sets run through configs/sweeps/banking77_cardinality.yaml.
+experiment: banking77__laya_en
+group: 02_banking77_laya
+seed: 13
+
+dataset:
+  name: banking77
+  task: k77_s0               # names the splits folder; must change with n_labels / label_seed
+  n_labels: 77
+  label_seed: 0
+  question_file: auto        # options = the sampled intent names, written to the splits folder
+  calib_n: 3000
+  train_probe_n: 1000
+
+model:
+  backend: laya
+  repo: convaiinnovations/laya
+  subfolder: null
+  device: cuda
+  precision: fp32
+  head_max_len: null
+  max_len: null
+  batch_size: 64
+  latency_probe_n: 50
+
+audit:
+  ece_bins: 15
+  bootstrap: 1000
+  coverages: [0.5, 0.8, 0.9]
+  target_accuracy: [0.90, 0.95]
+  risk_delta: 0.05
+  threshold_grid: 50

@@ -1,0 +1,33 @@
+# Declared training-data overlap for Laya, verified against the Laya repo at run time.
+# status: declared_in_training | declared_held_out | undeclared
+source_repo: NandhaKishorM/laya
+ref: main
+files:
+  - BENCHMARKS.md
+  - README.md
+  - research/scripts/bench_apps.py
+  - research/scripts/build_benchmark_nb.py
+datasets:
+  clinc150:
+    status: undeclared
+    keywords: ["clinc", "oos-eval", "clinc_oos"]
+    note: "Not mentioned in the repo. Tested empirically with the train-vs-test membership probe."
+  banking77:
+    status: declared_held_out
+    keywords: ["banking77"]
+    evidence_file: research/scripts/bench_apps.py
+    evidence: 'jev="banking77", in_training=False'
+  massive:
+    status: declared_held_out
+    keywords: ["massive"]
+    evidence_file: research/scripts/build_benchmark_nb.py
+    evidence: "Neither checkpoint trained on typed-decisions, MASSIVE or XNLI"
+  tobi_bueck_tickets:
+    status: declared_in_training
+    keywords: ["customer-support-tickets"]
+    evidence_file: research/scripts/bench_apps.py
+    evidence: 'note="10-way queue routing", in_training=True'
+  bitext:
+    status: undeclared
+    keywords: ["bitext"]
+    note: "Not mentioned in the repo."

@@ -1,0 +1,15 @@
+{
+  "n_orders": 3,
+  "n_test": 1500,
+  "accuracy_mean": 0.8084444444444444,
+  "accuracy_min": 0.8006666666666666,
+  "accuracy_max": 0.818,
+  "accuracy_sd": 0.008802356586817037,
+  "all_orders_agree": 0.7833333333333333,
+  "pairwise_agreement": 0.8488888888888889,
+  "chi2": 114.26280441134554,
+  "chi2_p": 1.9884399280149208e-20,
+  "spearman_position_recall": 0.16424745043683414,
+  "spearman_p": 0.3857744056177864,
+  "median_sd_ratio": 2.2005457219266753
+}

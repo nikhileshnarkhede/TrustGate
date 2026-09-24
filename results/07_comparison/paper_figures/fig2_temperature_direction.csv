@@ -1,0 +1,45 @@
+block,label,order,experiment,group,T_raw_refit,T_shipped,elicitation,backend,correction,direction
+Laya (EN checkpoint) | MASSIVE,en-US,0,massive_scenario__laya_multi__en-US_laya_en,03_massive_laya,0.7151848720900106,0.5,scores,laya,1.4303697441800212,over-confident
+Laya (EN) | Banking77 | number of options K,K = 5,50,banking77__laya_en__k5_s0,02_banking77_laya,1.1189610985564051,1.7601518630981445,scores,laya,0.6357184979407727,under-confident
+Laya (EN) | Banking77 | number of options K,"K = 10, label set 0",100,banking77__laya_en__k10_s0,02_banking77_laya,1.3427175469945345,1.0000158548355103,scores,laya,1.3426962587662115,over-confident
+Laya (EN) | Banking77 | number of options K,"K = 10, label set 1",101,banking77__laya_en__k10_s1,02_banking77_laya,1.0999509717104463,1.0000158548355103,scores,laya,1.099933532445217,over-confident
+Laya (EN) | Banking77 | number of options K,"K = 10, label set 2",102,banking77__laya_en__k10_s2,02_banking77_laya,1.4922824823434364,1.0000158548355103,scores,laya,1.4922588228252618,over-confident
+Laya (EN) | Banking77 | number of options K,K = 20,200,banking77__laya_en__k20_s0,02_banking77_laya,1.903970313814135,0.5,scores,laya,3.80794062762827,over-confident
+Laya (EN) | Banking77 | number of options K,K = 40,400,banking77__laya_en__k40_s0,02_banking77_laya,2.267525320470275,0.5,scores,laya,4.53505064094055,over-confident
+Laya (EN) | Banking77 | number of options K,K = 77,770,banking77__laya_en,02_banking77_laya,1.9596130054650984,0.5,scores,laya,3.919226010930197,over-confident
+Laya (EN) | CLINC150 | prompt wording and option order,"descriptive, original order",0,clinc150_domain__laya_en,01_clinc150_laya,0.5587208440218863,1.0000158548355103,scores,laya,0.5587119857352548,under-confident
+Laya (EN) | CLINC150 | prompt wording and option order,labels only,1,clinc150_domain__laya_en__labels_only,01_clinc150_laya,1.3999676575077575,1.0000158548355103,scores,laya,1.3999454616027405,over-confident
+Laya (EN) | CLINC150 | prompt wording and option order,alt wording,2,clinc150_domain__laya_en__alt_wording,01_clinc150_laya,0.5329678148572818,1.0000158548355103,scores,laya,0.5329593648742181,under-confident
+Laya (EN) | CLINC150 | prompt wording and option order,intent names,3,clinc150_domain__laya_en__intent_names,01_clinc150_laya,0.9651683197536971,1.0000158548355103,scores,laya,0.9651530174113638,under-confident
+Laya (EN) | CLINC150 | prompt wording and option order,descriptive long head,4,clinc150_domain__laya_en__descriptive_long_head,01_clinc150_laya,0.6907461908993463,1.0000158548355103,scores,laya,0.6907352394057444,under-confident
+Laya (EN) | CLINC150 | prompt wording and option order,intent names long head,5,clinc150_domain__laya_en__intent_names_long_head,01_clinc150_laya,0.7535897953267047,1.0000158548355103,scores,laya,0.7535778474738888,under-confident
+Laya (EN) | CLINC150 | prompt wording and option order,"descriptive, order 1",11,clinc150_domain__laya_en__shuffle_1,01_clinc150_laya,0.715209789084709,1.0000158548355103,scores,laya,0.7151984497309314,under-confident
+Laya (EN) | CLINC150 | prompt wording and option order,"descriptive, order 2",12,clinc150_domain__laya_en__shuffle_2,01_clinc150_laya,0.6881757961523697,1.0000158548355103,scores,laya,0.6881648854113076,under-confident
+Laya (EN) | CLINC150 | prompt wording and option order,"descriptive, order 3",13,clinc150_domain__laya_en__shuffle_3,01_clinc150_laya,0.7217186593826264,1.0000158548355103,scores,laya,0.7217072168334169,under-confident
+Laya (EN) | CLINC150 | prompt wording and option order,"descriptive, order 4",14,clinc150_domain__laya_en__shuffle_4,01_clinc150_laya,0.6493676860074837,1.0000158548355103,scores,laya,0.6493573905528691,under-confident
+Laya (EN) | CLINC150 | prompt wording and option order,"descriptive, order 5",15,clinc150_domain__laya_en__shuffle_5,01_clinc150_laya,0.707563801687864,1.0000158548355103,scores,laya,0.7075525835580369,under-confident
+Laya (EN) | CLINC150 | prompt wording and option order,"descriptive, order 6",16,clinc150_domain__laya_en__shuffle_6,01_clinc150_laya,0.602556573088044,1.0000158548355103,scores,laya,0.6025470198041578,under-confident
+Laya (EN) | CLINC150 | prompt wording and option order,"descriptive, order 7",17,clinc150_domain__laya_en__shuffle_7,01_clinc150_laya,0.6499035828931188,1.0000158548355103,scores,laya,0.6498932789420819,under-confident
+Laya (EN) | CLINC150 | prompt wording and option order,"descriptive, order 8",18,clinc150_domain__laya_en__shuffle_8,01_clinc150_laya,0.6136422263833315,1.0000158548355103,scores,laya,0.6136324973410224,under-confident
+Laya (EN) | CLINC150 | prompt wording and option order,"descriptive, order 9",19,clinc150_domain__laya_en__shuffle_9,01_clinc150_laya,0.6757538801597541,1.0000158548355103,scores,laya,0.6757431663630042,under-confident
+Laya (EN) | CLINC150 | prompt wording and option order,"descriptive, order 10",20,clinc150_domain__laya_en__shuffle_10,01_clinc150_laya,0.810062036137774,1.0000158548355103,scores,laya,0.8100491929410648,under-confident
+"Laya (multilingual) | MASSIVE | languages, high to low resource",en-US,0,massive_scenario__laya_multi,03_massive_laya,1.3918050423840036,1.0,scores,laya,1.3918050423840036,over-confident
+"Laya (multilingual) | MASSIVE | languages, high to low resource",de-DE,1,massive_scenario__laya_multi__de-DE,03_massive_laya,1.6704489316889177,1.0,scores,laya,1.6704489316889177,over-confident
+"Laya (multilingual) | MASSIVE | languages, high to low resource",es-ES,2,massive_scenario__laya_multi__es-ES,03_massive_laya,1.6340421845604338,1.0,scores,laya,1.6340421845604338,over-confident
+"Laya (multilingual) | MASSIVE | languages, high to low resource",fr-FR,3,massive_scenario__laya_multi__fr-FR,03_massive_laya,1.6252492568473254,1.0,scores,laya,1.6252492568473254,over-confident
+"Laya (multilingual) | MASSIVE | languages, high to low resource",ja-JP,4,massive_scenario__laya_multi__ja-JP,03_massive_laya,1.6441180291738886,1.0,scores,laya,1.6441180291738886,over-confident
+"Laya (multilingual) | MASSIVE | languages, high to low resource",zh-CN,5,massive_scenario__laya_multi__zh-CN,03_massive_laya,1.6201290184750812,1.0,scores,laya,1.6201290184750812,over-confident
+"Laya (multilingual) | MASSIVE | languages, high to low resource",hi-IN,6,massive_scenario__laya_multi__hi-IN,03_massive_laya,1.8497410186420256,1.0,scores,laya,1.8497410186420256,over-confident
+"Laya (multilingual) | MASSIVE | languages, high to low resource",ar-SA,7,massive_scenario__laya_multi__ar-SA,03_massive_laya,1.9150786448596586,1.0,scores,laya,1.9150786448596586,over-confident
+"Laya (multilingual) | MASSIVE | languages, high to low resource",sw-KE,8,massive_scenario__laya_multi__sw-KE,03_massive_laya,3.1076202413683687,1.0,scores,laya,3.1076202413683687,over-confident
+"Laya (multilingual) | MASSIVE | languages, high to low resource",am-ET,9,massive_scenario__laya_multi__am-ET,03_massive_laya,3.4364176491238196,1.0,scores,laya,3.4364176491238196,over-confident
+"Laya (multilingual) | MASSIVE | languages, high to low resource",km-KH,10,massive_scenario__laya_multi__km-KH,03_massive_laya,3.8031269236925014,1.0,scores,laya,3.8031269236925014,over-confident
+Qwen3-8B (exact scores) | all datasets,CLINC150,0,clinc150_domain__qwen3_8b,04_clinc150_qwen3,4.470774515627265,1.0,scores,hf_llm,4.470774515627265,over-confident
+Qwen3-8B (exact scores) | all datasets,"CLINC150, order 1",1,clinc150_domain__qwen3_8b__shuffle_1,04_clinc150_qwen3,4.587365911207463,1.0,scores,hf_llm,4.587365911207463,over-confident
+Qwen3-8B (exact scores) | all datasets,"CLINC150, order 2",2,clinc150_domain__qwen3_8b__shuffle_2,04_clinc150_qwen3,4.767857466373097,1.0,scores,hf_llm,4.767857466373097,over-confident
+Qwen3-8B (exact scores) | all datasets,Banking77 K = 10,20,banking77__qwen3_8b,05_banking77_qwen3,3.2220308149203665,1.0,scores,hf_llm,3.2220308149203665,over-confident
+Qwen3-8B (exact scores) | all datasets,Banking77 K = 77,21,banking77__qwen3_8b__k77_scores,05_banking77_qwen3,4.7426219784082235,1.0,scores,hf_llm,4.7426219784082235,over-confident
+Qwen3-8B (exact scores) | all datasets,MASSIVE en-US,40,massive_scenario__qwen3_8b,06_massive_qwen3,3.8691827963420438,1.0,scores,hf_llm,3.8691827963420438,over-confident
+Qwen3-8B (exact scores) | all datasets,MASSIVE de-DE,41,massive_scenario__qwen3_8b__de-DE,06_massive_qwen3,3.901145233833447,1.0,scores,hf_llm,3.901145233833447,over-confident
+Qwen3-8B (exact scores) | all datasets,MASSIVE hi-IN,46,massive_scenario__qwen3_8b__hi-IN,06_massive_qwen3,4.214360126057327,1.0,scores,hf_llm,4.214360126057327,over-confident
+Qwen3-8B (exact scores) | all datasets,MASSIVE km-KH,50,massive_scenario__qwen3_8b__km-KH,06_massive_qwen3,4.8083180055768855,1.0,scores,hf_llm,4.8083180055768855,over-confident

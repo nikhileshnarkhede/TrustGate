@@ -1,0 +1,13 @@
+# Variant: each domain described by its 15 CLINC intent names (most informative prompt).
+instructions: "Which domain does this request to a virtual assistant belong to?"
+options:
+  banking: "freeze account, routing, pin change, bill due, pay bill, account blocked, interest rate, min payment, bill balance, transfer, order checks, balance, spending history, transactions, report fraud"
+  credit_cards: "replacement card duration, expiration date, damaged card, improve credit score, report lost card, card declined, credit limit change, apr, redeem rewards, credit limit, rewards balance, application status, credit score, new card, international fees"
+  kitchen_and_dining: "food last, confirm reservation, how busy, ingredients list, calories, nutrition info, recipe, restaurant reviews, restaurant reservation, meal suggestion, restaurant suggestion, cancel reservation, ingredient substitution, cook time, accept reservations"
+  home: "what song, play music, todo list update, reminder, reminder update, calendar update, order status, update playlist, shopping list, calendar, next song, order, todo list, shopping list update, smart home"
+  auto_and_commute: "current location, oil change when, oil change how, uber, traffic, tire pressure, schedule maintenance, gas, mpg, distance, directions, last maintenance, gas type, tire change, jump start"
+  travel: "plug type, travel notification, translate, flight status, international visa, timezone, exchange rate, travel suggestion, travel alert, vaccines, lost luggage, book flight, book hotel, carry on, car rental"
+  utility: "weather, alarm, date, find phone, share location, timer, make call, calculator, definition, measurement conversion, flip coin, spelling, time, roll dice, text"
+  work: "pto request status, next holiday, insurance change, insurance, meeting schedule, payday, taxes, income, rollover 401k, pto balance, pto request, w2, schedule meeting, direct deposit, pto used"
+  small_talk: "who made you, meaning of life, who do you work for, do you have pets, what are your hobbies, fun fact, what is your name, where are you from, goodbye, thank you, greeting, tell joke, are you a bot, how old are you, what can i ask you"
+  meta: "change speed, user name, whisper mode, yes, change volume, no, change language, repeat, change accent, cancel, sync device, change user name, change ai name, reset settings, maybe"

@@ -1,0 +1,67 @@
+# Laya vs Qwen3-8B on matched items (compare) and the Laya -> Qwen -> human cascade (cascade).
+#   python -m trustgate compare --config configs/compare/laya_vs_qwen3.yaml
+#   python -m trustgate cascade --config configs/compare/laya_vs_qwen3.yaml
+# Paths are relative to results/. The first method of each dataset is the reference for paired differences.
+name: laya_vs_qwen3
+group: 07_comparison
+seed: 13
+audit:
+  ece_bins: 15
+  bootstrap: 1000
+  target_accuracy: [0.90, 0.95]
+  risk_delta: 0.05
+  threshold_grid: 50
+
+datasets:
+  clinc150:
+    methods:
+      Laya: 01_clinc150_laya/clinc150_domain__laya_en
+      Qwen scores: 04_clinc150_qwen3/clinc150_domain__qwen3_8b
+      Qwen verbalized: 04_clinc150_qwen3/clinc150_domain__qwen3_8b__verbalized
+      Qwen SC n=3: 04_clinc150_qwen3/clinc150_domain__qwen3_8b__sc3
+      Qwen SC n=10: 04_clinc150_qwen3/clinc150_domain__qwen3_8b__sc10
+    cascade: [Laya, Qwen scores]
+  banking77_k10:
+    methods:
+      Laya: 02_banking77_laya/banking77__laya_en__k10_s0
+      Qwen scores: 05_banking77_qwen3/banking77__qwen3_8b
+      Qwen verbalized: 05_banking77_qwen3/banking77__qwen3_8b__k10_verbalized
+      Qwen SC n=3: 05_banking77_qwen3/banking77__qwen3_8b__sc3
+      Qwen SC n=10: 05_banking77_qwen3/banking77__qwen3_8b__sc10
+    cascade: [Laya, Qwen scores]
+  banking77_k77:
+    methods:
+      Laya: 02_banking77_laya/banking77__laya_en
+      Qwen scores: 05_banking77_qwen3/banking77__qwen3_8b__k77_scores
+      Qwen verbalized: 05_banking77_qwen3/banking77__qwen3_8b__k77_verbalized
+      Qwen SC n=3: 05_banking77_qwen3/banking77__qwen3_8b__k77_scores__sc3
+      Qwen SC n=10: 05_banking77_qwen3/banking77__qwen3_8b__k77_scores__sc10
+    cascade: [Laya, Qwen scores]
+  massive_en:
+    methods:
+      Laya multilingual: 03_massive_laya/massive_scenario__laya_multi
+      Laya English: 03_massive_laya/massive_scenario__laya_multi__en-US_laya_en
+      Qwen scores: 06_massive_qwen3/massive_scenario__qwen3_8b
+      Qwen verbalized: 06_massive_qwen3/massive_scenario__qwen3_8b__en-US_verbalized
+      Qwen SC n=3: 06_massive_qwen3/massive_scenario__qwen3_8b__sc3
+      Qwen SC n=10: 06_massive_qwen3/massive_scenario__qwen3_8b__sc10
+    cascade: [Laya multilingual, Qwen scores]
+  massive_de:
+    methods:
+      Laya multilingual: 03_massive_laya/massive_scenario__laya_multi__de-DE
+      Qwen scores: 06_massive_qwen3/massive_scenario__qwen3_8b__de-DE
+      Qwen SC n=3: 06_massive_qwen3/massive_scenario__qwen3_8b__de-DE__sc3
+    cascade: [Laya multilingual, Qwen scores]
+  massive_hi:
+    methods:
+      Laya multilingual: 03_massive_laya/massive_scenario__laya_multi__hi-IN
+      Qwen scores: 06_massive_qwen3/massive_scenario__qwen3_8b__hi-IN
+      Qwen SC n=3: 06_massive_qwen3/massive_scenario__qwen3_8b__hi-IN__sc3
+    cascade: [Laya multilingual, Qwen scores]
+  massive_km:
+    methods:
+      Laya multilingual: 03_massive_laya/massive_scenario__laya_multi__km-KH
+      Qwen scores: 06_massive_qwen3/massive_scenario__qwen3_8b__km-KH
+      Qwen verbalized: 06_massive_qwen3/massive_scenario__qwen3_8b__km-KH_verbalized
+      Qwen SC n=3: 06_massive_qwen3/massive_scenario__qwen3_8b__km-KH__sc3
+    cascade: [Laya multilingual, Qwen scores]

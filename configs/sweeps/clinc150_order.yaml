@@ -1,0 +1,21 @@
+# Option-order sensitivity: CLINC150 domains, the descriptive prompt under 11 option orders.
+# shuffle_1 and shuffle_2 are shared with the prompt sweep and are reused if present.
+#   python -m trustgate sweep --config configs/sweeps/clinc150_order.yaml
+#   python -m trustgate positions --config configs/sweeps/clinc150_order.yaml
+name: clinc150_order
+base: configs/clinc150_laya_en.yaml
+common:
+  predict_splits: [calib, test, ood_test]
+  model: {latency_probe_n: 0}
+variants:
+  descriptive: {}
+  shuffle_1: {question_order_seed: 1}
+  shuffle_2: {question_order_seed: 2}
+  shuffle_3: {question_order_seed: 3}
+  shuffle_4: {question_order_seed: 4}
+  shuffle_5: {question_order_seed: 5}
+  shuffle_6: {question_order_seed: 6}
+  shuffle_7: {question_order_seed: 7}
+  shuffle_8: {question_order_seed: 8}
+  shuffle_9: {question_order_seed: 9}
+  shuffle_10: {question_order_seed: 10}

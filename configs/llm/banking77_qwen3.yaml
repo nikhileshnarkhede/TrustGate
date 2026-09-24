@@ -1,0 +1,30 @@
+# RQ2: local open-weights LLM on Banking77 (K = 10, label seed 0), same splits as the Laya run.
+experiment: banking77__qwen3_8b
+group: 05_banking77_qwen3
+seed: 13
+dataset:
+  name: banking77
+  task: k10_s0
+  n_labels: 10
+  label_seed: 0
+  question_file: auto
+  max_items: {calib: 1000, test: 1500, ood_test: 500}
+predict_splits: [calib, test, ood_test]
+model:
+  backend: hf_llm
+  repo: Qwen/Qwen3-8B         # open weights (Apache 2.0); about 16 GB download, loaded in 4-bit (~6 GB VRAM)
+  quantization: 4bit
+  device: cuda
+  elicitation: scores         # scores | verbalized | self_consistency
+  sc_samples: 3
+  sc_temperature: 1.0
+  gen_batch_size: 16
+  max_new_tokens: 16
+  latency_probe_n: 20
+audit:
+  ece_bins: 15
+  bootstrap: 1000
+  coverages: [0.5, 0.8, 0.9]
+  target_accuracy: [0.90, 0.95]
+  risk_delta: 0.05
+  threshold_grid: 50
