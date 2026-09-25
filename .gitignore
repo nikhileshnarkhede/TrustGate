@@ -13,6 +13,18 @@ data/
 !requirements.txt
 dist/
 
+# Paper draft: kept out of the public repo until the arXiv version is posted (source contains author info)
+Paper/
+
+# LaTeX build artifacts (if the paper is ever tracked)
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.out
+*.synctex.gz
+
 # Results: the repo tracks the paper tables, figures and sweep summaries only.
 # Every experiment folder (raw logits, per-run reports) ships in the release archive
 # built by scripts/pack_results.py.
