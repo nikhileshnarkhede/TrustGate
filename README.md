@@ -1,5 +1,7 @@
 # TrustGate
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24692723.svg)](https://doi.org/10.5281/zenodo.24692723)
+
 **Automate only what you have measured you can trust.**
 
 TrustGate is an independent audit of confidence in *System One* decision models: fast, non-autoregressive
@@ -124,3 +126,17 @@ results/            00_setup, 01-03 Laya, 04-06 Qwen3-8B, 07_comparison (paper t
 
 Code: MIT (see `LICENSE`). Datasets and models keep their own licenses (CLINC150 CC BY 3.0; Banking77 and
 MASSIVE CC BY 4.0; Laya and Qwen3 Apache 2.0). If you use TrustGate, please cite it (`CITATION.cff`).
+
+Archived release (code and full results): [doi:10.5281/zenodo.24692723](https://doi.org/10.5281/zenodo.24692723)
+
+```bibtex
+@misc{narkhede2026trustgate,
+  author       = {Narkhede, Nikhilesh},
+  title        = {{TrustGate}: calibration audit and confidence-gated triage for System One decision models},
+  year         = {2026},
+  publisher    = {Zenodo},
+  note         = {Software, version 0.1.0},
+  doi          = {10.5281/zenodo.24692723},
+  howpublished = {\url{https://doi.org/10.5281/zenodo.24692723}}
+}
+```
