@@ -6,8 +6,10 @@ authors:
   - family-names: "Narkhede"
     given-names: "Nikhilesh"
 version: 0.1.0
+doi: "10.5281/zenodo.24692723"
 date-released: 2026-11-30
 license: MIT
+url: "https://doi.org/10.5281/zenodo.24692723"
 repository-code: "https://github.com/nikhileshnarkhede/TrustGate"
 keywords:
   - calibration
