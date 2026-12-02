@@ -1,7 +1,7 @@
 # TrustGate
 
 [![arXiv](https://img.shields.io/badge/arXiv-2612.00235-b31b1b.svg)](https://arxiv.org/abs/2612.00235)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24692723.svg)](https://doi.org/10.5281/zenodo.24692723)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24692722.svg)](https://doi.org/10.5281/zenodo.24692722)
 
 Paper: [Confident, Not Calibrated: Auditing System-One Decision Models and LLMs for Automated Triage](https://arxiv.org/abs/2612.00235) (arXiv:2612.00235).
 
@@ -144,7 +144,7 @@ Paper: [arXiv:2612.00235](https://arxiv.org/abs/2612.00235)
 }
 ```
 
-Archived release (code and full results): [doi:10.5281/zenodo.24692723](https://doi.org/10.5281/zenodo.24692723)
+Archived release (code and full results, all versions): [doi:10.5281/zenodo.24692722](https://doi.org/10.5281/zenodo.24692722)
 
 ```bibtex
 @misc{narkhede2026trustgate,
@@ -152,8 +152,8 @@ Archived release (code and full results): [doi:10.5281/zenodo.24692723](https://
   title        = {{TrustGate}: calibration audit and confidence-gated triage for System One decision models},
   year         = {2026},
   publisher    = {Zenodo},
-  note         = {Software, version 0.1.0},
-  doi          = {10.5281/zenodo.24692723},
-  howpublished = {\url{https://doi.org/10.5281/zenodo.24692723}}
+  note         = {Software},
+  doi          = {10.5281/zenodo.24692722},
+  howpublished = {\url{https://doi.org/10.5281/zenodo.24692722}}
 }
 ```

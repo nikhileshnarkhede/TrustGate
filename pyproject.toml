@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "trustgate"
-version = "0.1.0"
+version = "0.1.1"
 description = "Calibration audit and confidence-gated triage for System One decision models"
 readme = "README.md"
 license = {text = "MIT"}
