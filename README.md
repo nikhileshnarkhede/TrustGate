@@ -1,6 +1,9 @@
 # TrustGate
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.00235-b31b1b.svg)](https://arxiv.org/abs/2612.00235)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24692723.svg)](https://doi.org/10.5281/zenodo.24692723)
+
+Paper: [Confident, Not Calibrated: Auditing System-One Decision Models and LLMs for Automated Triage](https://arxiv.org/abs/2612.00235) (arXiv:2612.00235).
 
 **Automate only what you have measured you can trust.**
 
@@ -125,7 +128,21 @@ results/            00_setup, 01-03 Laya, 04-06 Qwen3-8B, 07_comparison (paper t
 ## License and citation
 
 Code: MIT (see `LICENSE`). Datasets and models keep their own licenses (CLINC150 CC BY 3.0; Banking77 and
-MASSIVE CC BY 4.0; Laya and Qwen3 Apache 2.0). If you use TrustGate, please cite it (`CITATION.cff`).
+MASSIVE CC BY 4.0; Laya and Qwen3 Apache 2.0). If you use TrustGate, please cite the paper and the archived code (also in `CITATION.cff`).
+
+Paper: [arXiv:2612.00235](https://arxiv.org/abs/2612.00235)
+
+```bibtex
+@misc{narkhede2026confident,
+  author        = {Narkhede, Nikhilesh},
+  title         = {Confident, Not Calibrated: Auditing System-One Decision Models and {LLMs} for Automated Triage},
+  year          = {2026},
+  eprint        = {2612.00235},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2612.00235}
+}
+```
 
 Archived release (code and full results): [doi:10.5281/zenodo.24692723](https://doi.org/10.5281/zenodo.24692723)
 
