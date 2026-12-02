@@ -18,3 +18,16 @@ keywords:
   - LLM cascades
   - decision models
   - uncertainty
+preferred-citation:
+  type: generic
+  title: "Confident, Not Calibrated: Auditing System-One Decision Models and LLMs for Automated Triage"
+  authors:
+    - family-names: "Narkhede"
+      given-names: "Nikhilesh"
+      orcid: "https://orcid.org/0009-0004-6982-5905"
+  year: 2026
+  url: "https://arxiv.org/abs/2612.00235"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.00235"
+      description: "arXiv preprint"
